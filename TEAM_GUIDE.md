@@ -69,7 +69,7 @@ The Section 5 owner then runs `%run combine_results.py` to build the results tab
 
 | What | When |
 |---|---|
-| Everyone has the data running | ______ |
-| Results files uploaded | ______ |
-| Section drafts in the shared Google Doc | ______ |
-| Final PDF submitted (by ______) | ______ |
+| Everyone has the data running | Fri Dec 4 |
+| Results files committed (json, npy, 2 PNGs, notebook) | Mon Dec 7 |
+| Section drafts in the shared Google Doc | Wed Dec 9 |
+| Final PDF submitted (by Wentai) — one day of buffer before the Dec 11 deadline | Thu Dec 10 |
