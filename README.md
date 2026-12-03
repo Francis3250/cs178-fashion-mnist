@@ -1,6 +1,6 @@
 # CS 178 Final Project — Classification on Fashion-MNIST
 
-Team: Haidong Yan (kNN) · Wentai Yan (Logistic Regression) · Ziqi Diao (Nearest Centroid) · Charles (Neural Network)
+Team: Haidong Yan (kNN) · Wentai Yan (Logistic Regression) · Ziqi Diao (Nearest Centroid) · Charles Yeh (Neural Network)
 
 **Read `TEAM_GUIDE.md` first** — it has the data split, the workflow and what each person hands in.
 

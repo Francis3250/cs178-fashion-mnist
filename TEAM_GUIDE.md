@@ -42,7 +42,7 @@ Tuning more than one hyperparameter? Use a small grid, plot the most important o
 | `knn` | k-Nearest Neighbors | Haidong Yan | 2. Data Description |
 | `lr` | Logistic Regression | Wentai Yan | 4. Experimental Setup |
 | `centroid` | Nearest Centroid (baseline; + Decision Tree `tree` if time) | Ziqi Diao | 5. Experimental Results |
-| `nn` | Neural Network (MLP / small CNN) | Charles | 6. Insights |
+| `nn` | Neural Network (MLP / small CNN) | Charles Yeh | 6. Insights |
 
 Sections 1 (Summary), 3 (Classifiers: everyone writes 1–2 sentences + hyperparameter ranges for their own model) and 7 (Contributions): split at the end.
 
