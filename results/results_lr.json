@@ -1,0 +1,33 @@
+{
+  "model_key": "lr",
+  "model": "Logistic Regression",
+  "hyperparams_searched": {
+    "C": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10
+    ]
+  },
+  "best_hyperparams": {
+    "C": 0.1
+  },
+  "train_acc": 0.8725,
+  "val_acc": 0.8637,
+  "test_acc": 0.8458,
+  "test_per_class_acc": [
+    0.817,
+    0.953,
+    0.737,
+    0.87,
+    0.766,
+    0.924,
+    0.569,
+    0.934,
+    0.945,
+    0.943
+  ],
+  "train_time_sec": 45.6,
+  "notes": "Multinomial (softmax) logistic regression, L2 penalty, lbfgs solver, max_iter=1000; input = 784 pixels scaled to [0,1], no extra preprocessing"
+}
