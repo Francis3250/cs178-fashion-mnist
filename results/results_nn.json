@@ -1,0 +1,44 @@
+{
+  "model_key": "nn",
+  "model": "Neural Network",
+  "hyperparams_searched": {
+    "hidden_layer_sizes": [
+      [
+        64
+      ],
+      [
+        128
+      ],
+      [
+        128,
+        64
+      ],
+      [
+        256,
+        128
+      ]
+    ]
+  },
+  "best_hyperparams": {
+    "hidden_layer_sizes": [
+      128
+    ]
+  },
+  "train_acc": 0.9635,
+  "val_acc": 0.8958,
+  "test_acc": 0.8862,
+  "test_per_class_acc": [
+    0.821,
+    0.968,
+    0.785,
+    0.896,
+    0.813,
+    0.961,
+    0.723,
+    0.948,
+    0.979,
+    0.968
+  ],
+  "train_time_sec": 14.5,
+  "notes": "MLPClassifier with ReLU activation, Adam optimizer, alpha=0.0001, learning_rate_init=0.001, batch_size=128, max_iter=50, early_stopping=False. No extra preprocessing."
+}
