@@ -1,0 +1,36 @@
+{
+  "model_key": "knn",
+  "model": "k-Nearest Neighbors",
+  "hyperparams_searched": {
+    "n_neighbors": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      15,
+      21
+    ]
+  },
+  "best_hyperparams": {
+    "n_neighbors": 7
+  },
+  "train_acc": 0.8846,
+  "val_acc": 0.8587,
+  "test_acc": 0.8474,
+  "test_per_class_acc": [
+    0.855,
+    0.965,
+    0.803,
+    0.858,
+    0.75,
+    0.797,
+    0.58,
+    0.957,
+    0.944,
+    0.965
+  ],
+  "train_time_sec": 0.0,
+  "notes": "scikit-learn 1.7.2. Exact brute-force Euclidean search with uniform voting on pixels scaled to [0, 1]. Class-vote ties favor the lowest label ID. Validation-accuracy ties favor smaller k. Training accuracy includes self-neighbors. Fit time excludes neighbor searches."
+}
