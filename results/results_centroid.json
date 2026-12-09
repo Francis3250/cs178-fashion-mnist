@@ -1,0 +1,39 @@
+{
+  "model_key": "centroid",
+  "model": "Nearest Centroid",
+  "hyperparams_searched": {
+    "shrink_threshold": [
+      null,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10
+    ]
+  },
+  "best_hyperparams": {
+    "shrink_threshold": 7
+  },
+  "train_acc": 0.6842,
+  "val_acc": 0.6935,
+  "test_acc": 0.682,
+  "test_per_class_acc": [
+    0.688,
+    0.897,
+    0.478,
+    0.773,
+    0.628,
+    0.753,
+    0.147,
+    0.847,
+    0.738,
+    0.871
+  ],
+  "train_time_sec": 0.3,
+  "notes": "Euclidean distance; uniform class priors (default); input = 784 pixels scaled to [0,1], no extra preprocessing. None is the unshrunk baseline. Shrinkage threshold selected on validation accuracy."
+}
