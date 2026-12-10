@@ -57,7 +57,7 @@ Created automatically in `results/` and `figures/` by `evaluate.py`:
 | `figures/tuning_<key>.png` | train + validation accuracy vs. hyperparameter |
 | `figures/cm_<key>.png` | test confusion matrix with class names |
 
-Commit these 4 files + your notebook to the repo (see README for git commands).
+Commit these 4 files + your notebook to the repo (see the README in the repository root for git commands).
 The Section 5 owner then runs `%run combine_results.py` to build the results table, the accuracy bar chart, the per-class chart and the error-overlap figure.
 
 ## 6. Environment

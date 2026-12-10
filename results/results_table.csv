@@ -1,0 +1,5 @@
+model,best_hyperparams,train_acc,val_acc,test_acc,train_time_sec
+Nearest Centroid,"shrink_threshold=7",0.6842,0.6935,0.682,0.3
+k-Nearest Neighbors,"n_neighbors=7",0.8846,0.8587,0.8474,0.0
+Logistic Regression,"C=0.1",0.8725,0.8637,0.8458,45.6
+Neural Network,"hidden_layer_sizes=[128]",0.9635,0.8958,0.8862,14.5

@@ -1,0 +1,5 @@
+errors_of \ also_wrong_in,Nearest Centroid,k-Nearest Neighbors,Logistic Regression,Neural Network
+Nearest Centroid,1.000,0.359,0.378,0.259
+k-Nearest Neighbors,0.749,1.000,0.606,0.463
+Logistic Regression,0.780,0.599,1.000,0.527
+Neural Network,0.725,0.621,0.714,1.000

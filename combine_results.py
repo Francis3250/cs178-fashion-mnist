@@ -83,7 +83,7 @@ def per_class_plot(records, class_names):
     ax.set_xticks(x)
     ax.set_xticklabels(class_names, rotation=45, ha="right")
     ax.set_ylabel("test accuracy")
-    ax.legend(fontsize=8)
+    ax.legend(fontsize=8, ncol=len(records), loc="lower center", bbox_to_anchor=(0.5, 1.0), frameon=False)
     ax.grid(axis="y", alpha=0.3)
     fig.tight_layout()
     path = os.path.join(FIGURES_DIR, "per_class_acc.png")
